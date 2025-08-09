@@ -15,7 +15,7 @@
 
 ### About
 
-[TSQLite3Insert](https://github.com/isemenkov/libpassqlite/blob/master/source/builder/sqlite3.insert.pas) class encapsulates the SQLite3 database insert query.
+[TSQLite3Insert](https://github.com/LordVampir1983/libpassqlite/blob/master/source/builder/sqlite3.insert.pas) class encapsulates the SQLite3 database insert query.
 
 ```pascal
 uses
@@ -60,7 +60,7 @@ begin
 end;
 ```
 
-Or use [TSQLite3Builder](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Builder) object.
+Or use [TSQLite3Builder](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Builder) object.
 
 ```pascal
 function Insert : TSQLite3Insert;
