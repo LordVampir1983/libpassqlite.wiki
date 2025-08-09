@@ -21,7 +21,7 @@
 
 ### About
 
-[TSQLite3ResultRow](https://github.com/isemenkov/libpassqlite/blob/master/source/sqlite3/sqlite3.result_row.pas) class encapsulates the SQLite3 result concrete row.
+[TSQLite3ResultRow](https://github.com/LordVampir1983/libpassqlite/blob/master/source/sqlite3/sqlite3.result_row.pas) class encapsulates the SQLite3 result concrete row.
 
 ```pascal
 uses
