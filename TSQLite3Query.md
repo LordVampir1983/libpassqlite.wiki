@@ -13,7 +13,7 @@
 
 ### About
 
-[TSQLite3Query](https://github.com/isemenkov/libpassqlite/blob/master/source/sqlite3/sqlite3.query.pas) class encapsulates the SQLite3 query.
+[TSQLite3Query](https://github.com/LordVampir1983/libpassqlite/blob/master/source/sqlite3/sqlite3.query.pas) class encapsulates the SQLite3 query.
 
 ```pascal
 uses
@@ -34,7 +34,7 @@ constructor Create (AErrorsStack : PSQL3LiteErrorsStack; ADBHandle :
   ppsqlite3; AQuery : String; AFlags : TPrepareFlags);
 ```
 
-`AErrorsStack` is a pointer to [SQLite3ErrorsStack](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3ErrorsStack) class.
+`AErrorsStack` is a pointer to [SQLite3ErrorsStack](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3ErrorsStack) class.
 
 `ADBHandle` is a pointer to SQLite3 database handle.
 
@@ -194,7 +194,7 @@ Run the SQL query.
 function Run : TSQLite3Result;
 ```
 
-Method return [TSQLite3Result](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Result) object.
+Method return [TSQLite3Result](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Result) object.
 
 ###### Example
 
