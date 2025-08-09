@@ -24,7 +24,7 @@
 
 ### About
 
-[TSQLite3Delete](https://github.com/isemenkov/libpassqlite/blob/master/source/builder/sqlite3.delete.pas) class encapsulates the SQLite3 database delete query.
+[TSQLite3Delete](https://github.com/LordVampir1983/libpassqlite/blob/master/source/builder/sqlite3.delete.pas) class encapsulates the SQLite3 database delete query.
 
 ```pascal
 uses
@@ -69,7 +69,7 @@ begin
 end;
 ```
 
-Or use [TSQLite3Builder](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Builder) object.
+Or use [TSQLite3Builder](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Builder) object.
 
 ```pascal
 function Delete : TSQLite3Delete;
