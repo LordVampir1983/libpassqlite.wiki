@@ -18,7 +18,7 @@
 
 ### About
 
-[SQLite3Schema](https://github.com/isemenkov/libpassqlite/blob/master/source/builder/sqlite3.schema.pas) is class to working with database table schema.
+[SQLite3Schema](https://github.com/LordVampir1983/libpassqlite/blob/master/source/builder/sqlite3.schema.pas) is class to working with database table schema.
 
 
 
