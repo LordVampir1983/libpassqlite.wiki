@@ -45,7 +45,7 @@
 
 ### About
 
-[TSQLite3Select](https://github.com/isemenkov/libpassqlite/blob/master/source/builder/sqlite3.select.pas) class encapsulates the SQLite3 database table select part of query.
+[TSQLite3Select](https://github.com/LordVampir1983/libpassqlite/blob/master/source/builder/sqlite3.select.pas) class encapsulates the SQLite3 database table select part of query.
 
 ```pascal
 uses
@@ -90,7 +90,7 @@ begin
 end;
 ```
 
-Or use [TSQLite3Builder](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Builder) object.
+Or use [TSQLite3Builder](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Builder) object.
 
 ```pascal
 function Select : TSQLite3Select;
@@ -923,7 +923,7 @@ Run query and get result.
 function Get : TSQLite3Result;
 ```
 
-Result presents by [TSQLite3Result](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Result) object.
+Result presents by [TSQLite3Result](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Result) object.
 
 ###### Example
 
