@@ -18,7 +18,7 @@
 
 ### About
 
-[TSQLite3Table](https://github.com/isemenkov/libpassqlite/blob/master/source/sqlite3/sqlite3.table.pas) class encapsulates the SQLite3 database table.
+[TSQLite3Table](https://github.com/LordVampir1983/libpassqlite/blob/master/source/sqlite3/sqlite3.table.pas) class encapsulates the SQLite3 database table.
 
 ```pascal
 uses
@@ -62,7 +62,7 @@ begin
 end;
 ```
 
-Or use [TSQLite3Builder](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Builder) object.
+Or use [TSQLite3Builder](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Builder) object.
 
 ```pascal
 function Table (ATableName : String) : TSQLite3Table;
@@ -90,7 +90,7 @@ end;
 
 ### New
 
-Create new table from [TSQLite3Schema](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Schema) object.
+Create new table from [TSQLite3Schema](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Schema) object.
 
 ```pascal
 procedure New (ASchema : TSQLite3Schema);
@@ -121,7 +121,7 @@ end;
 
 ### NewIfNotExists
 
-Create new table if it not exists from [TSQLite3Schema](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Schema) object.
+Create new table if it not exists from [TSQLite3Schema](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Schema) object.
 
 ```pascal
 procedure NewIfNotExists (ASchema : TSQLite3Schema);
@@ -327,7 +327,7 @@ end;
 
 #### Select
 
-Create new [TSQLite3Select](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Select) object for table.
+Create new [TSQLite3Select](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Select) object for table.
 
 ```pascal
 function Select : TSQLite3Select;
@@ -353,7 +353,7 @@ end;
 
 #### Insert
 
-Create new [TSQLite3Insert](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Insert) object for table.
+Create new [TSQLite3Insert](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Insert) object for table.
 
 ```pascal
 function Insert : TSQLite3Insert;
@@ -379,7 +379,7 @@ end;
 
 #### Update
 
-Create new [TSQLite3Update](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Update) object for table.
+Create new [TSQLite3Update](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Update) object for table.
 
 ```pascal
 function Update : TSQLite3Update;
@@ -405,7 +405,7 @@ end;
 
 #### Delete
 
-Create new [TSQLite3Delete](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Delete) object for table.
+Create new [TSQLite3Delete](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Delete) object for table.
 
 ```pascal
 function Delete : TSQLite3Delete;
