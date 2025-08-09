@@ -27,7 +27,7 @@
 
 ### About
 
-[TSQLite3Update](https://github.com/isemenkov/libpassqlite/blob/master/source/builder/sqlite3.update.pas) class encapsulates the SQLite3 database update of query.
+[TSQLite3Update](https://github.com/LordVampir1983/libpassqlite/blob/master/source/builder/sqlite3.update.pas) class encapsulates the SQLite3 database update of query.
 
 ```pascal
 uses
@@ -72,7 +72,7 @@ begin
 end;
 ```
 
-Or use [TSQLite3Builder](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Builder) object.
+Or use [TSQLite3Builder](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Builder) object.
 
 ```pascal
 function Update : TSQLite3Update;
