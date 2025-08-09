@@ -55,11 +55,11 @@ begin
 end;
 ```
 
-`sqlite3_open_v2` function needs c-string parameter for database name. For comfortable working with c-strings in pascal exists [c-string wrapper](https://github.com/isemenkov/pascalutils/wiki/API.CString).
+`sqlite3_open_v2` function needs c-string parameter for database name. For comfortable working with c-strings in pascal exists [c-string wrapper](https://github.com/LordVampir1983/pascalutils/wiki/API.CString).
 
 #### Errors processing
 
-Many SQLite3 API functions returns error code. For comfortable working with error codes exists [TArrayErrorsStack](https://github.com/isemenkov/pascalutils/wiki/TArrayErrorsStack) and [TListErrorsStack](https://github.com/isemenkov/pascalutils/wiki/TListErrorsStack) containers.
+Many SQLite3 API functions returns error code. For comfortable working with error codes exists [TArrayErrorsStack](https://github.com/LordVampir1983/pascalutils/wiki/TArrayErrorsStack) and [TListErrorsStack](https://github.com/LordVampir1983/pascalutils/wiki/TListErrorsStack) containers.
 
 ###### Example
 
@@ -104,7 +104,7 @@ function sqlite3_prepare_v3(db : psqlite3; const zSql : PAnsiChar; nByte :
   PAnsiChar) : Integer;
 ```
 
-`sqlite3_prepare_v3` function needs c-string parameter for query. For comfortable working with c-strings in pascal exists [c-string wrapper](https://github.com/isemenkov/pascalutils/wiki/API.CString).
+`sqlite3_prepare_v3` function needs c-string parameter for query. For comfortable working with c-strings in pascal exists [c-string wrapper](https://github.com/LordVampir1983/pascalutils/wiki/API.CString).
 
 ```pascal
 function sqlite3_step(pStmt : psqlite3_stmt) : Integer;
@@ -207,7 +207,7 @@ end;
 
 To read data from database exists `sqlite3_column_int`, `sqlite_column_text`, etc functions. Details on [SQLite C/C++ API page](https://www.sqlite.org/c3ref/stmt.html).
 
-Functions that returns string data return PByte type. For this reason first need change data type to PAnsiString. For comfortable working with c-strings in pascal exists [c-string wrapper](https://github.com/isemenkov/pascalutils/wiki/API.CString).
+Functions that returns string data return PByte type. For this reason first need change data type to PAnsiString. For comfortable working with c-strings in pascal exists [c-string wrapper](https://github.com/LordVampir1983/pascalutils/wiki/API.CString).
 
 ```pascal
 API.CString.Create(PAnsiChar(sqlite3_column_text(StatementHandle, 0)))
@@ -263,7 +263,7 @@ end;
 
 It is safer to insert new data into the database by data binding instead of set them into sql query. For this using `sqlite_bind_int`, `sqlite_bind_text`, etc functions. Details on [SQLite C/C++ API page](https://www.sqlite.org/c3ref/stmt.html).
 
-For text bindings, it is important to not change or delete the string until run the query. With [API.CString](https://github.com/isemenkov/pascalutils/wiki/API.CString) object may use [ToUniquePAnsiChar](https://github.com/isemenkov/pascalutils/wiki/API.CString#touniquepansichar) method.
+For text bindings, it is important to not change or delete the string until run the query. With [API.CString](https://github.com/LordVampir1983/pascalutils/wiki/API.CString) object may use [ToUniquePAnsiChar](https://github.com/LordVampir1983/pascalutils/wiki/API.CString#touniquepansichar) method.
 
 ```pascal
 sqlite3_bind_text(StatementHandle, 0, 
@@ -324,4 +324,4 @@ end;
 
 ### Object wrapper
 
-For comfortable works with database possible use [TSQLite3Database](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Database) object.
+For comfortable works with database possible use [TSQLite3Database](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Database) object.
