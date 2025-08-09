@@ -16,7 +16,7 @@
 
 ### About
 
-[TSQLite3DatabaseConnection](https://github.com/isemenkov/libpassqlite/blob/master/source/sqlite3/sqlite3.connection.pas) class encapsulates the connection to SQLite3 database.
+[TSQLite3DatabaseConnection](https://github.com/LordVampir1983/libpassqlite/blob/master/source/sqlite3/sqlite3.connection.pas) class encapsulates the connection to SQLite3 database.
 
 ```pascal
 uses
@@ -37,7 +37,7 @@ constructor Create (AErrorsStack : PSQL3LiteErrorsStack; AHandle :
   ppsqlite3; AFilename : String; AFlags : TConnectFlags);
 ```
 
-`AErrorsStack` is a pointer to [SQLite3ErrorsStack](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3ErrorsStack) class.
+`AErrorsStack` is a pointer to [SQLite3ErrorsStack](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3ErrorsStack) class.
 
 `AHandle` is a pointer to SQLite3 database handle.
 
