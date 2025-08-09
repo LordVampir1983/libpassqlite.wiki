@@ -38,7 +38,7 @@ constructor Create (AFilename : String; AFlags : TConnectFlags =
   [SQLITE_OPEN_CREATE, SQLITE_OPEN_READWRITE]);
 ```
 
-`AFlags` is set of [TSQLite3DatabaseConnection flag](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3DatabaseConnection#connection-flags).
+`AFlags` is set of [TSQLite3DatabaseConnection flag](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3DatabaseConnection#connection-flags).
 
 ###### Example
 
@@ -64,7 +64,7 @@ To get database errors use `Errors` property.
 property Errors : TSQL3LiteErrorsStack;
 ```
 
-Method returns [TSQLite3ErrorsStack](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3ErrorsStack) object.
+Method returns [TSQLite3ErrorsStack](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3ErrorsStack) object.
 
 ###### Example
 
@@ -95,7 +95,7 @@ function RawQuery (ASQL : String; AFlags : TPrepareFlags =
   [SQLITE_PREPARE_NORMALIZE]) : TSQLite3Query;
 ```
 
-Method returns [TSQLite3Query](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Query) object.
+Method returns [TSQLite3Query](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Query) object.
 
 ###### Example
 
@@ -119,7 +119,7 @@ end;
 
 ### Table
 
-To manipulate database table use [TSQLite3Table](https://github.com/isemenkov/libpassqlite/wiki/TSQLite3Table).
+To manipulate database table use [TSQLite3Table](https://github.com/LordVampir1983/libpassqlite/wiki/TSQLite3Table).
 
 ```pascal
 function Table (ATableName : String) : TSQLite3Table;
